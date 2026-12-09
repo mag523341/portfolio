@@ -2,7 +2,7 @@
 layout: default
 title: Portfolio Project
 description: ENGRD 2020 - Fall 26 
-permalink: /projects/truss-brdge/
+permalink: /projects/truss-bridge/
 featured: true
 ---
 
